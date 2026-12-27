@@ -1,344 +1,129 @@
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00F7D9&center=true&width=750&lines=Hey+👋+I'm+Chanchala+Sai+Gowtham;Infrastructure+Specialist+%40+Kyndryl;Cross-Platform+QA+%26+Systems+Engineering;Data-Driven+%26+AI-Curious+📊"/>
-</p>
+<h1 align="center">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Sai Gowtham, Infrastructure Specialist at Kyndryl. Animation: invoices pass four checks, and a forged one is caught."></picture>
+</h1>
 
 <p align="center">
-<a href="https://gowtham-071.github.io/My-Portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-00F7D9?style=for-the-badge&logo=githubpages&logoColor=black"/>
-</a>
-<a href="https://www.linkedin.com/in/chanchala-sai-gowtham-a06314322">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:saigowtham712@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<a href="https://gowtham-071.github.io/My-Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" width="150" alt="Portfolio"></picture></a>
+<a href="https://gowtham-071.github.io/My-Portfolio/assets/Chanchala_Sai_Gowtham.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-resume-dark.svg"><img src="assets/button-resume-light.svg" width="150" alt="Resume"></picture></a>
+<a href="https://www.linkedin.com/in/chanchala-sai-gowtham-a06314322/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" width="150" alt="LinkedIn"></picture></a>
+<a href="mailto:saigowtham712@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" width="150" alt="Email me"></picture></a>
 </p>
-
----
-
-<table>
-<tr>
-
-<td align="center" width="40%">
-
-<img src="https://raw.githubusercontent.com/Gowtham-071/Gowtham-071/main/Me.jpg"
-width="100%"
-style="max-width:380px;border-radius:12px;"
-alt="Profile Image"/>
-
-</td>
-
-<td width="60%" style="vertical-align:top;padding-left:25px;">
-
-<h2>👨‍💻 About Me</h2>
-
-<ul>
-<li>🏢 <b>Infrastructure Specialist @ Kyndryl</b> (Bangalore) — building depth in enterprise IT infrastructure, networking, cloud operations, and systems administration</li>
-<li>🎓 B.Tech Graduate in <b>Computer Science &amp; Engineering</b> @ CMR University (2022–2026 | CGPA: <b>8.07</b>)</li>
-<li>⚙️ Building hands-on observability &amp; automation labs with <b>Prometheus, Alertmanager, Grafana, Python &amp; Docker Compose</b></li>
-<li>🧪 Background across <b>cross-platform QA</b> (Web, Linux, Windows, Android), <b>data preprocessing pipelines</b>, and <b>applied AI/ML</b></li>
-<li>📝 Published researcher — paper accepted at <b>IEEE ICDCA 2026</b></li>
-<li>📊 Secured <b>Karnataka PGCET 2026</b> Rank <b>927 (MBA)</b> &amp; <b>3353 (M.Tech)</b> before opting to launch my full-time industry career</li>
-</ul>
-
-</td>
-</tr>
-</table>
-
----
-
-# 📊 What I Work On (Core Focus)
-
-* Enterprise IT infrastructure fundamentals, networking (OSI, TCP/IP, DNS, DHCP, VPN), and Linux/Windows administration
-* Service monitoring, alerting, noise inhibition, and self-healing automation labs
-* Cross-platform manual, exploratory, functional, regression, and security QA across web, desktop, and mobile apps
-* Data cleaning, preprocessing pipelines, validation, and KPI reconciliation using Python & SQL
-* Structured troubleshooting, root-cause diagnostics, and clear technical documentation
-
-> I focus on **engineering reliable systems from cloud to code** — questioning assumptions, validating behavior, and turning technical findings into clear decisions.
-
----
-
-# 💼 Experience
-
-### 🏢 Infrastructure Specialist — Kyndryl, Bangalore
-**Oct 2026 – Present**
-
-* Undergoing structured technical training in networking and enterprise infrastructure fundamentals
-* Building hands-on foundations in IT infrastructure, cloud operations, systems administration, and service monitoring
-* Applying structured troubleshooting, root-cause diagnostics, and technical documentation practices
-
----
-
-### 🧪 Software Testing Intern — DragBin *(Remote)*
-**Jun 2026 – Oct 2026**
-
-* Performed manual, functional, and security QA across web, Ubuntu (`.deb`), Windows, and Android (`.apk`) builds
-* Identified confusing user steps and suggested simpler UX flows, helping shape product decisions
-* Made a major contribution to the live feedback feature for video editors and creators, and contributed ideas for the creators' blog
-* Built Python & Playwright validation scripts and verified encryption, XSS protection, and metadata fixes with structured evidence
-
----
-
-### 🧪 Software Quality Assurance Tester — RampUp Infotech *(Freelance)*
-**Jun 2026 – Aug 2026**
-
-* Delivered manual, exploratory, functional, regression, and JMeter load testing across 4 client platforms: **Dawa** (E-Pharmacy & ERP), **Mangalmai** (E-Commerce & CMS), **Mcube** (Gaming E-Commerce — Playwright E2E, India vs. Dubai parity, SEO/GEO audit), and **Quedash** (Sales Analytics & 3-way KPI reconciliation)
-* Analyzed complete user journeys to surface usability issues beyond technical defects and suggested product/UX improvements
-* Prioritized defect severity, documented detailed reproduction steps, and collaborated with developers to verify fixes
-
----
-
-### 📱 Beta Tester — OPPO *(Confidential Program, Remote)*
-**Dec 2025 – Jun 2026**
-
-* Performed functional, performance, and regression testing on pre-release smartphone hardware and OS builds under strict NDA
-* Validated device stability, UI behavior, hardware performance, and OS-level interactions across real-world scenarios
-* Reported bugs via OPPO's internal feedback system with clear reproduction steps and verified monthly OS update fixes
-
----
-
-### 🤖 AI & ML Intern — Edunet Foundation (AICTE – EduSkills) *(Remote)*
-**Jan 2026 – Mar 2026**
-
-* Designed and developed **Fashion Studio**, a modular Generative AI web assistant using Python, Streamlit, LLMs, and diffusion models
-* Integrated external AI APIs for trend analysis, idea enhancement, and image generation
-
----
-
-### 🧠 Data Preprocessing Intern — LucidML, Bangalore *(Onsite)*
-**Oct 2025 – Mar 2026**
-
-* Processed and validated large-scale multimedia datasets using Python in Jupyter Notebook for downstream analytics
-* Executed and monitored automated data pipeline workflows on VM environments, diagnosing and resolving processing failures
-* Managed dataset uploads and synchronization with Google Cloud Storage to keep datasets structured and analysis-ready
-
----
-
-### 🤖 AI Intern — AICTE TechSaksham (Microsoft & SAP) *(Remote)*
-**Feb 2025 – Apr 2025**
-
-* Built an AI-based medical diagnosis application applying OpenCV, Streamlit, computer vision, and deep learning
-* Analyzed, validated, and processed healthcare data using Python and verified outputs against expected results
-
----
-
-# 🚀 Key Projects
-
-### 🛠️ Self-Healing Cloud Ops Monitoring Lab *(Latest)*
-*Python (Flask) · Prometheus · Alertmanager · Grafana · Docker Compose · GitHub Actions*
-
-[![CI](https://github.com/Gowtham-071/cloud-ops-monitoring/actions/workflows/ci.yml/badge.svg)](https://github.com/Gowtham-071/cloud-ops-monitoring/actions/workflows/ci.yml)
-
-* Built an automated monitoring and self-remediation lab that detects service outages, restarts the service via webhook, verifies health, and logs each incident in JSON and CSV with a unique ID
-* Achieved automatic recovery in ~**18–29 seconds** (Prometheus scrapes every 5s and fires alerts after 10s down)
-* Added **crash-loop protection** (stops after 3 restarts in 5 minutes), a **30s cooldown**, and **Alertmanager noise inhibition** to suppress secondary warnings during outages
-
-🔗 https://github.com/Gowtham-071/cloud-ops-monitoring
-
----
-
-### 🔒 FORENSIQ — AI-Financial Document Fraud Detection System
-*Python · CNN · Triple-OCR · Flask · ELA*
-
-* Built a four-stream multi-modal system combining CNN visual forensics, triple-OCR consensus (Tesseract, EasyOCR, PaddleOCR), arithmetic semantic validation, and vendor registry checks
-* Achieved **85.0% accuracy and 0.926 AUC-ROC** on a 3,786-invoice benchmark, cutting average audit time per invoice from 9+ minutes to under 30 seconds
-* Designed a semantic validation gate recovering **91% of lossless digital forgeries** invisible to pixel-based detection, plus a vendor registry layer to catch impersonation attacks
-* Built a Flask dashboard with ELA heatmap visualization for auditor inspection
-* **Research accepted for publication at IEEE ICDCA 2026**
-
-🔗 https://github.com/Gowtham-071/Multi-Modal-Approach-to-Automated-Financial-Document-Forgery-Detection
-
----
-
-### 🧪 Enterprise QA & Test Engineering — RampUp Infotech
-*Manual & Exploratory QA · Playwright · Apache JMeter · Data Reconciliation · SEO/Parity Audit*
-
-* End-to-end QA across four production client platforms (**Dawa**, **Mangalmai**, **Mcube**, and **Quedash**), covering RBAC/CRM workflows, load testing, regional parity audits, Playwright E2E checks, and 3-way KPI reconciliation
-* Sanitized test case workbook and defect log preview available on my portfolio
-
-🔗 https://gowtham-071.github.io/My-Portfolio/#projects
-
----
-
-### 🖥️ System Monitoring Dashboard
-*Python · Streamlit · psutil · Pandas*
-
-* Built a real-time system health monitor tracking CPU, memory, disk usage, network statistics, and top processes
-* Added historical performance graphs and threshold-based health alerts (CPU >80%, Memory >85%, Disk >90%)
-* Enabled CSV log export of system performance logs for diagnostics and reporting
-
-🔗 https://github.com/Gowtham-071/system-monitor-dashboard
-
----
-
-### 🌊 ResQ – Disaster Analytics System *(Group Project)*
-*Python · Computer Vision · YOLO · Satellite & Drone Imagery*
-
-* Built an AI-based system to detect floods and wildfires in real time using satellite and drone imagery
-* Developed a web application connecting disaster victims with rescue teams for faster on-ground coordination
-
-🏆 First Runner-Up – CAUSE 2025
-
-🔗 https://github.com/Gowtham-071/ResQ
-
----
-
-### 👗 Fashion Studio – Generative AI Design Assistant
-*Python · Streamlit · LLMs · Diffusion Models*
-
-* Built a modular AI-powered fashion design assistant supporting trend analysis, idea enhancement, and image generation via external AI APIs (developed during AICTE – EduSkills AI & ML internship)
-
-🔗 https://github.com/Gowtham-071/Fashion-Studio
-
----
-
-### 🏥 Medical Imaging Data Analytics System
-*Python · Pandas · Matplotlib · Streamlit*
-
-* Cleaned and preprocessed healthcare datasets using Pandas and ran exploratory data analysis on symptoms and diseases
-* Built an interactive Streamlit dashboard presenting insights in a simple, non-technical view for end users
-
-🔗 https://github.com/Gowtham-071/Implementation-of-AI-Powered-Medical-Diagnosis-System
-
----
-
-# 🏆 Achievements, Leadership & Certifications
-
-### Achievements
-* 📝 **Research Paper Accepted for Publication – IEEE ICDCA 2026** (FORENSIQ)
-* 🥈 **First Runner-Up – CAUSE 2025** (ResQ Project)
-* 📊 **Karnataka PGCET 2026** – Rank **927 (MBA)** | Rank **3353 (M.Tech)**
-* 📱 **Selected Beta Tester – OPPO Confidential Program** (Dec 2025 – Jun 2026)
-* 🏅 **Spirit of Innovation Award – CAUSE 2023**
-
-### Leadership & Community
-* 🤝 **Rotaract Member** – 60+ hours of community service (tree plantation, disaster relief) and career guidance sessions for students
-
-### Certifications
-* 📜 **OCI Certified Generative AI Professional** – Oracle
-* 📜 **OCI Certified Data Science Professional** – Oracle
-* 📜 **Python (Basic)** – HackerRank (2025)
-* 📜 **SQL (Basic)** – HackerRank (2025)
-* 📜 **Power BI Workshop** – FutureProof AI Trainings (2025)
-* 📜 **Learning Data Analytics: 1 Foundations** – Microsoft & LinkedIn
-* 📜 **Data Analytics and Visualization Job Simulation** – Accenture (Forage, 2024)
-* 📜 **Data Mining** – Udemy
-
----
-
-# 🛠️ Tech Stack
-
-### Infrastructure, Observability & Cloud
-
-<p>
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Alertmanager-E6522C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
-<img src="https://img.shields.io/badge/Virtualization-4A5568?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ITIL%20Fundamentals-09427D?style=for-the-badge"/>
-</p>
-
-### Networking & Systems
-
-<p>
-<img src="https://img.shields.io/badge/OSI%20Model-00599C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TCP/IP-00599C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/UDP-00599C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DNS-1E90FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DHCP-6A5ACD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/IPv4%2FIPv6-2B6CB0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/VPN-2D3748?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/HTTP/HTTPS-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/System%20Monitoring-38A169?style=for-the-badge"/>
-</p>
-
-### Testing & QA
-
-<p>
-<img src="https://img.shields.io/badge/Manual%20%26%20Exploratory-6A5ACD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Functional%20%26%20Regression-6A5ACD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cross--Platform%20QA-6A5ACD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data%20Reconciliation-4A5568?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
-<img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-<img src="https://img.shields.io/badge/Agile%2FScrum-09427D?style=for-the-badge"/>
-</p>
-
-### Programming & Databases
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-</p>
-
-### Data & AI / ML
-
-<p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/CNN-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OCR-5A29E4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/YOLO-00B8D9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-</p>
-
-### Tools
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge"/>
-</p>
-
----
-
-# 🌍 Contact Me
 
 <p align="center">
-
-<a href="https://gowtham-071.github.io/My-Portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-00F7D9?style=for-the-badge&logo=githubpages&logoColor=black"/>
-</a>
-
-<a href="mailto:saigowtham712@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/chanchala-sai-gowtham-a06314322">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Gowtham-071">
-<img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/numbers-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/numbers-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg"><img src="assets/numbers-light.svg" width="100%" alt="85.0% accuracy detecting forged documents on 3,786 invoices. Under 30 seconds to check an invoice, down from over 9 minutes. 4 client apps tested end to end at RampUp."></picture>
 </p>
 
----
+## Projects
 
-# 💡 Belief
+<p>
+<a href="https://github.com/Gowtham-071/Multi-Modal-Approach-to-Automated-Financial-Document-Forgery-Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-forgery-dark.svg"><img src="assets/project-forgery-light.svg" width="415" alt="Document Forgery Detection: published at IEEE ICDCA 2026"></picture></a>
+<a href="https://github.com/Gowtham-071/ResQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-resq-dark.svg"><img src="assets/project-resq-light.svg" width="415" alt="ResQ Disaster Analytics: First Runner-Up at CAUSE 2025"></picture></a>
+<a href="https://github.com/Gowtham-071/cloud-ops-monitoring"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cloud-dark.svg"><img src="assets/project-cloud-light.svg" width="415" alt="Self-Healing Cloud Ops: detects a stopped service and restarts it"></picture></a>
+<a href="https://github.com/Gowtham-071/system-monitor-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-monitor-dark.svg"><img src="assets/project-monitor-light.svg" width="415" alt="System Monitoring Dashboard: live CPU, memory, disk and network usage"></picture></a>
+</p>
+
+**Read more:** [IEEE paper](https://ieeexplore.ieee.org/document/11620092/) · [Sample test cases from RampUp](https://gowtham-071.github.io/My-Portfolio/#projects) · [Fashion Studio](https://github.com/Gowtham-071/Fashion-Studio), a generative AI design assistant
+
+## Experience
+
+**Click any role to open it.**
+
+<details>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-kyndryl-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-kyndryl-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-kyndryl-dark.svg"><img src="assets/role-kyndryl-light.svg" width="94%" alt="Kyndryl, Infrastructure Specialist, Oct 2026 to present"></picture></summary>
+<ul><ul>
+<li>Building a foundation in enterprise IT infrastructure, networking and operations in Bengaluru</li>
+<li>Applying structured troubleshooting, root-cause diagnostics and technical documentation practices</li>
+</ul></ul>
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-dragbin-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-dragbin-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-dragbin-dark.svg"><img src="assets/role-dragbin-light.svg" width="94%" alt="DragBin, Software Testing Intern, Jun to Oct 2026"></picture></summary>
+<ul><ul>
+<li>Tested the web platform, Windows and Ubuntu desktop apps, and Android builds</li>
+<li>Identified confusing user steps and suggested simpler flows</li>
+<li>Made a major contribution to the live feedback feature for video editors</li>
+<li>Contributed creative ideas for the creators' blog</li>
+<li><a href="https://gowtham-071.github.io/My-Portfolio/assets/DragBin_Chanchala_Sai_Gowtham.pdf">Experience letter</a></li>
+</ul></ul>
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-rampup-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-rampup-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-rampup-dark.svg"><img src="assets/role-rampup-light.svg" width="94%" alt="RampUp Infotech, Software QA Tester, Jun to Aug 2026"></picture></summary>
+<ul><ul>
+<li><b>Dawa</b>, e-pharmacy: roles and permissions, assign queue, rewards and load tests</li>
+<li><b>Mangalmai</b>, e-commerce: sign-in, discount rules and blog</li>
+<li><b>Mcube</b>, gaming e-commerce: Playwright tests, and comparing the India and Dubai stores</li>
+<li><b>Quedash</b>, sales analytics: dashboards, filters and KPI checks</li>
+<li><a href="https://gowtham-071.github.io/My-Portfolio/assets/RampUp_QA_Sample_Test_Cases.xlsx">Sample test cases (Excel)</a> · <a href="https://gowtham-071.github.io/My-Portfolio/assets/Experience_Letter_Chanchala_Sai_Gowtham_Rampup.pdf">Experience letter</a></li>
+</ul></ul>
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-oppo-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-oppo-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-oppo-dark.svg"><img src="assets/role-oppo-light.svg" width="94%" alt="OPPO, Beta Tester (Confidential Program), Dec 2025 to Jun 2026"></picture></summary>
+<ul><ul>
+<li>Evaluated pre-release smartphone hardware and OS builds through structured testing and confidential bug tracking</li>
+</ul></ul>
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-edunet-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-edunet-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-edunet-dark.svg"><img src="assets/role-edunet-light.svg" width="94%" alt="Edunet Foundation, AI and ML Intern, Jan to Mar 2026"></picture></summary>
+<ul><ul>
+<li>Built Fashion Studio, a generative AI design assistant, with Python and Streamlit</li>
+<li>Connected external AI APIs for trend analysis, idea enhancement and image generation</li>
+<li><a href="https://github.com/Gowtham-071/Fashion-Studio">Project</a> · <a href="https://gowtham-071.github.io/My-Portfolio/assets/AICTE%20AIML_Completion.pdf">Certificate</a></li>
+</ul></ul>
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-lucidml-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-lucidml-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-lucidml-dark.svg"><img src="assets/role-lucidml-light.svg" width="94%" alt="LucidML, Data Preprocessing Intern, Oct 2025 to Mar 2026"></picture></summary>
+<ul><ul>
+<li>Processed and validated large multimedia datasets with Python in Jupyter Notebook</li>
+<li>Monitored data pipelines on virtual machines, and diagnosed and resolved failures</li>
+<li>Managed dataset uploads and syncing with Google Cloud Storage</li>
+<li><a href="https://gowtham-071.github.io/My-Portfolio/assets/Completion%20Letter_LucidML.pdf">Completion letter</a></li>
+</ul></ul>
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-techsaksham-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-techsaksham-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-techsaksham-dark.svg"><img src="assets/role-techsaksham-light.svg" width="94%" alt="AICTE TechSaksham, AI Intern, Feb to Apr 2025"></picture></summary>
+<ul><ul>
+<li>Built an AI-based medical diagnosis project using deep learning and computer vision</li>
+<li><a href="https://github.com/Gowtham-071/Implementation-of-AI-Powered-Medical-Diagnosis-System">Project</a> · <a href="https://gowtham-071.github.io/My-Portfolio/assets/TechSaksham_Certificate.pdf">Certificate</a></li>
+</ul></ul>
+</details>
+
+**B.Tech in Computer Science**, CMR University, 2022 to 2026, CGPA 8.07
+
+## Skills
 
 <p align="center">
-<b>"sUccess depends on the second letter."</b> – Steve Jobs
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/skills-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/skills-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skill badges around a rotating globe: Windows, Linux, Bash, Docker, Prometheus, Grafana, Python, SQL, Jupyter, Pandas, NumPy, Matplotlib, TensorFlow, PyTorch, OpenCV, Scikit-learn, Flask, Streamlit, Git, GitHub, VS Code, Figma, Playwright and GitHub Actions, plus networking, systems, testing and soft skills"></picture>
+</p>
+
+## Certifications
+
+<p>
+<a href="https://academy.claude.com/verify/602dd8d3abe01bb7ddea011ca6ed0f2f"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cert-claude-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cert-claude-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cert-claude-dark.svg"><img src="assets/cert-claude-light.svg" alt="Claude Code 101, Claude Academy, December 2026"></picture></a>
+<a href="https://gowtham-071.github.io/My-Portfolio/assets/Learning%20Data%20Analytics%201%20Foundations_LinkedIn.jpg"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cert-analytics-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cert-analytics-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cert-analytics-dark.svg"><img src="assets/cert-analytics-light.svg" alt="Learning Data Analytics: Foundations, LinkedIn Learning, September 2025"></picture></a>
+<a href="https://gowtham-071.github.io/My-Portfolio/assets/HackerRank_PY_Basic.jpg"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cert-python-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cert-python-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cert-python-dark.svg"><img src="assets/cert-python-light.svg" alt="Python (Basic), HackerRank, September 2025"></picture></a>
+<a href="https://gowtham-071.github.io/My-Portfolio/assets/HackerRank_SQL_Basic.jpg"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cert-sql-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cert-sql-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cert-sql-dark.svg"><img src="assets/cert-sql-light.svg" alt="SQL (Basic), HackerRank, September 2025"></picture></a>
+</p>
+
+[See all my certifications](https://gowtham-071.github.io/My-Portfolio/#certifications)
+
+## Achievements and Moments
+
+<p>
+<a href="https://www.linkedin.com/posts/chanchala-sai-gowtham-a06314322_graduation-cmruniversity-computerscience-activity-7542105504869761024-arhU"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/moment-graduation-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/moment-graduation-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/moment-graduation-dark.svg"><img src="assets/moment-graduation-light.svg" alt="B.Tech graduation, CMR University, December 2026"></picture></a>
+<a href="https://www.linkedin.com/posts/chanchala-sai-gowtham-a06314322_kyndryl-kyndrylindia-infrastructurespecialist-activity-7519260938684825600-0P6U"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/moment-kyndryl-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/moment-kyndryl-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/moment-kyndryl-dark.svg"><img src="assets/moment-kyndryl-light.svg" alt="Joined Kyndryl as an Infrastructure Specialist, October 2026"></picture></a>
+<a href="https://www.linkedin.com/posts/chanchala-sai-gowtham-a06314322_growthmindset-fromexperiencetoexcellence-activity-7318843241473183744-84VU"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/moment-cause-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/moment-cause-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/moment-cause-dark.svg"><img src="assets/moment-cause-light.svg" alt="First Runner-Up at CAUSE 2025, with the ResQ team"></picture></a>
+<a href="https://www.linkedin.com/posts/chanchala-sai-gowtham-a06314322_microsoft-azure-java-activity-7308824945961193472-CSqZ"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/moment-azure-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/moment-azure-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/moment-azure-dark.svg"><img src="assets/moment-azure-light.svg" alt="Microsoft Azure event, deploying Java apps, March 2025"></picture></a>
+</p>
+
+**Community:** Rotaract member, with 60+ hours of community service.
+
+<p align="center">I enjoy learning how systems work, and I'd love to grow into <b>cloud operations</b> over time.</p>
+
+<p align="center">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/quote-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/quote-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg"><img src="assets/quote-light.svg" width="100%" alt="sUccess depends on the second letter."></picture>
 </p>
