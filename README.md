@@ -29,7 +29,7 @@
 **Click any role to open it.**
 
 <details>
-<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-kyndryl-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-kyndryl-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-kyndryl-dark.svg"><img src="assets/role-kyndryl-light.svg" width="94%" alt="Kyndryl, Infrastructure Specialist, Oct 2026 to present"></picture></summary>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-kyndryl-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-kyndryl-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-kyndryl-dark.svg"><img src="assets/role-kyndryl-light.svg" width="94%" align="absmiddle" alt="Kyndryl, Infrastructure Specialist, Oct 2026 to present"></picture></summary>
 <ul><ul>
 <li>Building a foundation in enterprise IT infrastructure, networking and operations in Bengaluru</li>
 <li>Applying structured troubleshooting, root-cause diagnostics and technical documentation practices</li>
@@ -37,7 +37,7 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-dragbin-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-dragbin-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-dragbin-dark.svg"><img src="assets/role-dragbin-light.svg" width="94%" alt="DragBin, Software Testing Intern, Jun to Oct 2026"></picture></summary>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-dragbin-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-dragbin-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-dragbin-dark.svg"><img src="assets/role-dragbin-light.svg" width="94%" align="absmiddle" alt="DragBin, Software Testing Intern, Jun to Oct 2026"></picture></summary>
 <ul><ul>
 <li>Tested the web platform, Windows and Ubuntu desktop apps, and Android builds</li>
 <li>Identified confusing user steps and suggested simpler flows</li>
@@ -48,7 +48,7 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-rampup-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-rampup-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-rampup-dark.svg"><img src="assets/role-rampup-light.svg" width="94%" alt="RampUp Infotech, Software QA Tester, Jun to Aug 2026"></picture></summary>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-rampup-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-rampup-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-rampup-dark.svg"><img src="assets/role-rampup-light.svg" width="94%" align="absmiddle" alt="RampUp Infotech, Software QA Tester, Jun to Aug 2026"></picture></summary>
 <ul><ul>
 <li><b>Dawa</b>, e-pharmacy: roles and permissions, assign queue, rewards and load tests</li>
 <li><b>Mangalmai</b>, e-commerce: sign-in, discount rules and blog</li>
@@ -59,14 +59,14 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-oppo-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-oppo-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-oppo-dark.svg"><img src="assets/role-oppo-light.svg" width="94%" alt="OPPO, Beta Tester (Confidential Program), Dec 2025 to Jun 2026"></picture></summary>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-oppo-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-oppo-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-oppo-dark.svg"><img src="assets/role-oppo-light.svg" width="94%" align="absmiddle" alt="OPPO, Beta Tester (Confidential Program), Dec 2025 to Jun 2026"></picture></summary>
 <ul><ul>
 <li>Evaluated pre-release smartphone hardware and OS builds through structured testing and confidential bug tracking</li>
 </ul></ul>
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-edunet-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-edunet-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-edunet-dark.svg"><img src="assets/role-edunet-light.svg" width="94%" alt="Edunet Foundation, AI and ML Intern, Jan to Mar 2026"></picture></summary>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-edunet-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-edunet-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-edunet-dark.svg"><img src="assets/role-edunet-light.svg" width="94%" align="absmiddle" alt="Edunet Foundation, AI and ML Intern, Jan to Mar 2026"></picture></summary>
 <ul><ul>
 <li>Built Fashion Studio, a generative AI design assistant, with Python and Streamlit</li>
 <li>Connected external AI APIs for trend analysis, idea enhancement and image generation</li>
@@ -75,7 +75,7 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-lucidml-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-lucidml-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-lucidml-dark.svg"><img src="assets/role-lucidml-light.svg" width="94%" alt="LucidML, Data Preprocessing Intern, Oct 2025 to Mar 2026"></picture></summary>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-lucidml-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-lucidml-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-lucidml-dark.svg"><img src="assets/role-lucidml-light.svg" width="94%" align="absmiddle" alt="LucidML, Data Preprocessing Intern, Oct 2025 to Mar 2026"></picture></summary>
 <ul><ul>
 <li>Processed and validated large multimedia datasets with Python in Jupyter Notebook</li>
 <li>Monitored data pipelines on virtual machines, and diagnosed and resolved failures</li>
@@ -85,7 +85,7 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-techsaksham-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-techsaksham-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-techsaksham-dark.svg"><img src="assets/role-techsaksham-light.svg" width="94%" alt="AICTE TechSaksham, AI Intern, Feb to Apr 2025"></picture></summary>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/role-techsaksham-phone-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/role-techsaksham-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/role-techsaksham-dark.svg"><img src="assets/role-techsaksham-light.svg" width="94%" align="absmiddle" alt="AICTE TechSaksham, AI Intern, Feb to Apr 2025"></picture></summary>
 <ul><ul>
 <li>Built an AI-based medical diagnosis project using deep learning and computer vision</li>
 <li><a href="https://github.com/Gowtham-071/Implementation-of-AI-Powered-Medical-Diagnosis-System">Project</a> · <a href="https://gowtham-071.github.io/My-Portfolio/assets/TechSaksham_Certificate.pdf">Certificate</a></li>
