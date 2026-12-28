@@ -22,7 +22,7 @@
 <a href="https://github.com/Gowtham-071/system-monitor-dashboard"><picture><source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/project-monitor-dark.svg" width="100%"><source media="(max-width: 1011px) and (prefers-color-scheme: light)" srcset="assets/project-monitor-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/project-monitor-dark.svg" width="49%"><img src="assets/project-monitor-light.svg" width="49%" alt="System Monitoring Dashboard: live CPU, memory, disk and network usage"></picture></a>
 </p>
 
-**Read more:** [IEEE paper](https://ieeexplore.ieee.org/document/11620092/) · [Sample test cases from RampUp](https://gowtham-071.github.io/My-Portfolio/#projects) · [Fashion Studio](https://github.com/Gowtham-071/Fashion-Studio), a generative AI design assistant
+**Read more:** [IEEE paper](https://ieeexplore.ieee.org/document/11620092/) · [Sample test cases from RampUp](https://gowtham-071.github.io/My-Portfolio/#projects) · [Fashion Studio](https://github.com/Gowtham-071/Fashion-Studio).
 
 ## Experience
 
