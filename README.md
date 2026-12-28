@@ -92,7 +92,9 @@
 </ul></ul>
 </details>
 
-**B.Tech in Computer Science**, CMR University, 2022 to 2026, CGPA 8.07
+## Education
+
+<p><a href="https://cmr.edu.in/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/education-phone-dark.svg" width="100%"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/education-phone-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg" width="98.5%"><img src="assets/education-light.svg" width="98.5%" alt="CMR University, Bengaluru: B.Tech in Computer Science Engineering, 2022 to 2026, graduated, CGPA 8.07"></picture></a></p>
 
 ## Skills
 
